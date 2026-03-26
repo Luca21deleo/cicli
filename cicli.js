@@ -1,0 +1,10 @@
+let num = 2
+for(let i = 1; i <= 10; i++) {
+    console.log(i * num);
+    
+}
+let num2 = 5
+for(let i = 1; i <= 5; i++){
+    console.log(i * num2);
+    
+}
